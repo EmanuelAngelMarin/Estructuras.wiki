@@ -8,3 +8,16 @@
 ### La mayoría de las estructuras naturales cuentan con una belleza impresionante y una majestuosidad que solo puede ser atribuida a la acción de la naturaleza y a su sistema de creación.
 
 ### Para la formación de estas estructuras juegan un papel importante múltiples factores, como lo son el clima, el relieve, la temperatura y otros. Cada uno de ellos tiene el poder de catalizar la aparición de las estructuras naturales.
+### Ejemplos:
+
+### -El esqueleto de los seres vertebrados. 
+
+### -Caparazón de los animales.
+
+### -Formas de los seres vivos. 
+
+### -Telarañas.
+
+### -Montañas.
+
+
